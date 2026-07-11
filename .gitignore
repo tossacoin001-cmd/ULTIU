@@ -1,0 +1,15 @@
+# Secrets: never commit
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node (in case code lands here later)
+node_modules/
+dist/
+.next/
